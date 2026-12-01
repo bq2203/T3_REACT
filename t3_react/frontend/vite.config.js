@@ -3,9 +3,8 @@ import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vite.dev/config/
-export default defineConfig(({ mode }) => {
-  // dev (npm run dev) -> '/'   |   build y preview -> '/T3_React/'
-  const base = mode === 'development' ? '/' : '/T3_React/'
+export default defineConfig(() => {
+  const base = '/'
 
   return {
     base,
